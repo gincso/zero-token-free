@@ -1,11 +1,21 @@
 {
   "version": "1.0",
-  "default": "gpt-4o-mini",
-  "provider": "openai",
-  "baseUrl": "https://api.openai.com/v1",
-  "models": [
-    { "id": "deepseek-v4-flash-free", "name": "deepseek-v4-flash-free", "tier": "free" },
-    { "id": "gpt-4o-mini", "name": "gpt-4o-mini", "tier": "free" },
-    { "id": "o4-mini", "name": "o4-mini", "tier": "free" }
-  ]
+  "default": "openrouter/deepseek/deepseek-chat",
+  "providers": {
+    "openrouter": {
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "models": [
+        { "id": "deepseek/deepseek-chat", "name": "DeepSeek V3", "tier": "free" },
+        { "id": "deepseek/deepseek-r1", "name": "DeepSeek R1", "tier": "free" },
+        { "id": "microsoft/phi-3-mini-128k-instruct", "name": "Phi-3 Mini", "tier": "free" }
+      ]
+    },
+    "openai": {
+      "baseUrl": "https://api.openai.com/v1",
+      "models": [
+        { "id": "gpt-4o-mini", "name": "GPT-4o Mini", "tier": "free" },
+        { "id": "o4-mini", "name": "O4 Mini", "tier": "free" }
+      ]
+    }
+  }
 }
